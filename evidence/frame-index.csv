@@ -1,0 +1,61 @@
+capture,frame,relative_time_seconds,outer_source,outer_destination,message
+Part_04.pcapng,377,47.078225774,127.0.1.1,127.0.0.2,UE Context Release Request
+Part_04.pcapng,378,47.084436944,127.0.0.2,127.0.0.3,Release Access Bearers Request
+Part_04.pcapng,379,47.089197064,127.0.0.3,127.0.0.6,PFCP Session Modification Request
+Part_04.pcapng,380,47.089794503,127.0.0.6,127.0.0.3,PFCP Session Modification Response
+Part_04.pcapng,381,47.090685234,127.0.0.3,127.0.0.2,Release Access Bearers Response
+Part_04.pcapng,382,47.095301012,127.0.0.2,127.0.1.1,UE Context Release Command
+Part_04.pcapng,383,47.097713950,127.0.1.1,127.0.0.2,UE Context Release Complete
+Part_2.pcapng,495,68.822958366,127.0.1.1,127.0.0.2,S1 Setup Request
+Part_2.pcapng,497,68.828609785,127.0.0.2,127.0.1.1,S1 Setup Response
+Part_2.pcapng,769,106.664390819,127.0.1.1,127.0.0.2,Initial UE Message with Attach Request
+Part_2.pcapng,771,106.710268140,127.0.0.2,127.0.1.1,NAS Identity Request
+Part_2.pcapng,785,106.777488982,127.0.1.1,127.0.0.2,NAS Identity Response
+Part_2.pcapng,786,106.798152250,127.0.0.2,127.0.0.8,Authentication-Information Request
+Part_2.pcapng,812,107.151479213,127.0.0.8,127.0.0.2,Authentication-Information Answer
+Part_2.pcapng,813,107.176867849,127.0.0.2,127.0.1.1,NAS Authentication Request
+Part_2.pcapng,815,107.215216136,127.0.1.1,127.0.0.2,NAS Authentication Response
+Part_2.pcapng,816,107.220473146,127.0.0.2,127.0.1.1,NAS Security Mode Command
+Part_2.pcapng,817,107.272621120,127.0.1.1,127.0.0.2,NAS Security Mode Complete
+Part_2.pcapng,818,107.276011711,127.0.0.2,127.0.0.8,Update Location Request
+Part_2.pcapng,826,107.295879987,127.0.0.8,127.0.0.2,Update Location Answer
+Part_2.pcapng,827,107.318712675,127.0.0.2,127.0.0.3,S11 Create Session Request
+Part_2.pcapng,829,107.344904053,127.0.0.3,127.0.0.6,SGW PFCP Session Establishment Request
+Part_2.pcapng,830,107.361983191,127.0.0.6,127.0.0.3,SGW PFCP Session Establishment Response
+Part_2.pcapng,831,107.368437076,127.0.0.3,127.0.0.4,S5-C Create Session Request
+Part_2.pcapng,832,107.402375638,127.0.0.4,127.0.0.9,Gx Credit-Control Request
+Part_2.pcapng,839,107.459035720,127.0.0.9,127.0.0.4,Gx Credit-Control Answer
+Part_2.pcapng,841,107.479632545,127.0.0.4,127.0.0.7,PGW PFCP Session Establishment Request
+Part_2.pcapng,845,107.507555372,127.0.0.4,127.0.0.3,S5-C Create Session Response
+Part_2.pcapng,847,107.515228593,127.0.0.6,127.0.0.3,PFCP Session Modification Response
+Part_2.pcapng,848,107.516581790,127.0.0.3,127.0.0.2,S11 Create Session Response
+Part_2.pcapng,849,107.525051248,127.0.0.2,127.0.1.1,Initial Context Setup Request
+Part_2.pcapng,855,107.823857642,127.0.1.1,127.0.0.2,Initial Context Setup Response and Uplink NAS Transport
+Part_2.pcapng,856,107.831202377,127.0.0.2,127.0.0.3,Modify Bearer Request
+Part_2.pcapng,860,107.840128927,127.0.0.3,127.0.0.2,Modify Bearer Response
+Part_2.pcapng,1281,165.375938208,127.0.1.1,127.0.0.2,UE Context Release Request
+Part_2.pcapng,1282,165.379461390,127.0.0.2,127.0.0.3,Release Access Bearers Request
+Part_2.pcapng,1285,165.381098897,127.0.0.3,127.0.0.2,Release Access Bearers Response
+Part_2.pcapng,1286,165.382090856,127.0.0.2,127.0.1.1,UE Context Release Command
+Part_2.pcapng,1287,165.383030269,127.0.1.1,127.0.0.2,UE Context Release Complete
+Part_2.pcapng,1381,176.529473455,127.0.1.1,127.0.0.2,Initial UE Message with Service Request
+Part_2.pcapng,1382,176.535459650,127.0.0.2,127.0.1.1,Initial Context Setup Request
+Part_2.pcapng,1383,176.699087990,127.0.1.1,127.0.0.2,UE Capability Info Indication
+Part_2.pcapng,1384,176.793363648,127.0.1.1,127.0.0.6,S1-U uplink ICMP Echo Request
+Part_2.pcapng,1385,176.793665419,127.0.0.6,127.0.0.7,S5-U uplink ICMP Echo Request
+Part_2.pcapng,1386,176.805043482,127.0.0.7,127.0.0.6,S5-U downlink ICMP Echo Reply
+Part_2.pcapng,1387,176.806232194,127.0.0.6,127.0.0.3,PFCP Session Report Request
+Part_2.pcapng,1388,176.807475614,127.0.0.3,127.0.0.6,PFCP Session Report Response
+Part_2.pcapng,1389,176.807655779,127.0.0.3,127.0.0.2,Downlink Data Notification
+Part_2.pcapng,1390,176.810571823,127.0.0.2,127.0.0.3,Downlink Data Notification Acknowledgement
+Part_2.pcapng,1394,176.906157067,127.0.1.1,127.0.0.2,Initial Context Setup Response
+Part_2.pcapng,1395,176.906667839,127.0.0.2,127.0.0.3,Modify Bearer Request
+Part_2.pcapng,1396,176.907930333,127.0.0.3,127.0.0.6,PFCP Session Modification Request
+Part_2.pcapng,1397,176.908279027,127.0.0.6,127.0.1.1,S1-U downlink ICMP Echo Reply
+Part_2.pcapng,1398,176.908507165,127.0.0.6,127.0.0.3,PFCP Session Modification Response
+Part_2.pcapng,1399,176.908813109,127.0.0.3,127.0.0.2,Modify Bearer Response
+Part_2.pcapng,1436,181.474426262,127.0.0.6,127.0.0.7,S5-U uplink ICMP Echo Request
+Part_2.pcapng,1686,211.282707893,127.0.0.7,127.0.0.6,S5-U downlink ICMP Echo Request
+Part_2.pcapng,1687,211.282885315,127.0.0.6,127.0.1.1,S1-U downlink ICMP Echo Request
+Part_2.pcapng,1688,211.309460671,127.0.1.1,127.0.0.6,S1-U uplink ICMP Echo Reply
+Part_2.pcapng,1689,211.309853771,127.0.0.6,127.0.0.7,S5-U uplink ICMP Echo Reply

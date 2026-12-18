@@ -1,0 +1,27 @@
+# Raw captures, original coursework, and private lab data
+*.pcap
+*.pcapng
+*.cap
+*.pcap.gz
+*.pcapng.gz
+*.cap.gz
+*.pcap.zst
+*.pcapng.zst
+*.zip
+*.docx
+*.pdf
+*.log
+*.db
+*.sqlite*
+*.bson
+*.env
+.env.*
+*.pem
+*.key
+ue.conf
+/private/
+/subscriber-data/
+
+# Reviewed public packet excerpts
+!/evidence/captures/attach-tunnels-public.pcapng
+!/evidence/captures/idle-release-public.pcapng
